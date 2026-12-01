@@ -53,8 +53,8 @@ describe("POST /api/analyze-packaging", () => {
     expect(body.data.analysis.anomalies).toHaveLength(1);
 
     const request = vi.mocked(providerMock.runStructuredVisionTask).mock.calls[0]![0];
-    expect(request.image.mediaType).toBe("image/jpeg");
-    expect(request.image.base64).toBe(Buffer.from(JPEG_BYTES).toString("base64"));
+    expect(request.image?.mediaType).toBe("image/jpeg");
+    expect(request.image?.base64).toBe(Buffer.from(JPEG_BYTES).toString("base64"));
     expect(request.userText).toContain("Side of the box");
   });
 

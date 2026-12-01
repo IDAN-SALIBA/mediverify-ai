@@ -52,7 +52,7 @@ export async function buildReadinessReport(): Promise<ReadinessReport> {
   const nafdacRegister = registry.available ? "loaded" : "missing";
   if (!registry.available) warnings.push("No Greenbook snapshot: NAFDAC checks use format rules only.");
 
-  const directory = path.isAbsolute(env.DRUG_CATALOG_DIR) ? env.DRUG_CATALOG_DIR : path.join(process.cwd(), env.DRUG_CATALOG_DIR);
+  const directory = path.isAbsolute(env.DRUG_CATALOG_DIR) ? env.DRUG_CATALOG_DIR : path.join(/*turbopackIgnore: true*/ process.cwd(), env.DRUG_CATALOG_DIR);
   const { drugs, problems } = await loadCatalogFromDir(directory);
   const approved = drugs.filter((drug) => drug.review.state === "approved").length;
   if (approved === 0) warnings.push("No pharmacist-approved drug entries: every lookup uses the AI fallback (no dosing).");

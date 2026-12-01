@@ -128,7 +128,7 @@ let registryPromise: Promise<Registry> | null = null;
 export function getRegistry(snapshotPath: string = DEFAULT_SNAPSHOT_PATH): Promise<Registry> {
   if (!registryPromise) {
     const logger = createLogger({ component: "nafdac-registry" });
-    const absolutePath = path.isAbsolute(snapshotPath) ? snapshotPath : path.join(process.cwd(), snapshotPath);
+    const absolutePath = path.isAbsolute(snapshotPath) ? snapshotPath : path.join(/*turbopackIgnore: true*/ process.cwd(), snapshotPath);
 
     registryPromise = loadSnapshotFile(absolutePath)
       .then((snapshot) => {

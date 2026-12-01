@@ -133,7 +133,7 @@ export function getDrugCatalog(options: CatalogOptions = {}): Promise<DrugCatalo
   if (!catalogPromise) {
     const logger = options.logger ?? createLogger({ component: "drug-catalog" });
     const directory = options.directory ?? DEFAULT_CATALOG_DIR;
-    const absolute = path.isAbsolute(directory) ? directory : path.join(process.cwd(), directory);
+    const absolute = path.isAbsolute(directory) ? directory : path.join(/*turbopackIgnore: true*/ process.cwd(), directory);
 
     let includeUnreviewed = options.includeUnreviewed ?? false;
     if (includeUnreviewed && process.env.NODE_ENV === "production") {
