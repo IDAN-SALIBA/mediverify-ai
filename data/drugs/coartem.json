@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "coartem",
+  "content": {
+    "displayName": "Coartem",
+    "aliases": ["Coartem Dispersible", "Coartem 20/120", "Coartem 80/480"],
+    "genericName": "Artemether + Lumefantrine",
+    "drugClass": "Antimalarial (artemisinin-based combination therapy, ACT)",
+    "usedFor": "Treating uncomplicated malaria caused by Plasmodium falciparum. It is not for preventing malaria and not for treating severe malaria.",
+    "activeIngredients": [
+      { "name": "Artemether", "strength": "20 mg per tablet (80 mg in the 80/480 tablet)" },
+      { "name": "Lumefantrine", "strength": "120 mg per tablet (480 mg in the 80/480 tablet)" }
+    ],
+    "formsAndStrengths": [
+      "Tablets: artemether 20 mg / lumefantrine 120 mg",
+      "Tablets: artemether 80 mg / lumefantrine 480 mg (where available)",
+      "Dispersible tablets for young children: artemether 20 mg / lumefantrine 120 mg"
+    ],
+    "brandOwner": "Novartis",
+    "manufacturerNote": "Coartem is a Novartis brand. Many other companies make artemether-lumefantrine under different brand names.",
+    "adultDosing": {
+      "appliesTo": "Adults and children weighing 35 kg or more, using 20 mg/120 mg tablets",
+      "doseInstructions": [
+        "4 tablets per dose, 6 doses in total over 3 days.",
+        "First dose when malaria is diagnosed, second dose 8 hours later, then one dose every morning and evening on the next 2 days."
+      ],
+      "maximum": null,
+      "howToTake": [
+        "Take each dose with food or a milky drink. The medicine is absorbed poorly on an empty stomach.",
+        "Finish all 6 doses even if you feel better.",
+        "If your pack contains 80 mg/480 mg tablets, the number of tablets per dose is different. Follow the instructions on that pack."
+      ],
+      "duration": "3 days (6 doses)"
+    },
+    "childrenNote": "Children's doses depend on body weight. Use the weight chart on the pack or ask a pharmacist. Dispersible tablets are made for young children.",
+    "keyWarnings": [
+      "Do not take it if you are allergic to artemether, lumefantrine or any ingredient in the tablets.",
+      "It does not treat severe malaria. Severe malaria needs hospital care straight away.",
+      "Tell a doctor or pharmacist about all other medicines you take, including heart medicines, because some interact with it."
+    ],
+    "seekHelpIf": [
+      "Signs of severe malaria: confusion, fits, difficulty breathing, very dark urine, yellow eyes, or being unable to keep fluids down.",
+      "You are no better after finishing all 6 doses.",
+      "Signs of an allergic reaction: rash, swelling of the face or lips, or difficulty breathing."
+    ],
+    "packagingRedFlags": [
+      "The pack should name Novartis. A pack called Coartem that names a different company is a serious red flag.",
+      "The strength should read artemether 20 mg / lumefantrine 120 mg (or 80 mg / 480 mg). Any other strength under the Coartem name is suspicious.",
+      "The batch number and expiry date should be printed on both the box and each blister strip, and they should match.",
+      "A price far below what licensed pharmacies charge, or sale outside a pharmacy, is a warning sign."
+    ],
+    "sources": [
+      {
+        "title": "Coartem (artemether/lumefantrine) tablets: US prescribing information (FDA)",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/022268s019lbl.pdf"
+      },
+      {
+        "title": "Coartem 20 mg/120 mg and 80 mg/480 mg: Novartis international package leaflet (Rwanda FDA)",
+        "url": "https://rwandafda.gov.rw/wp-content/uploads/2024/02/Coartem_20_120mg_Artemether_20mg_and%20Lumefantrine_120mg_tablets_PIL.pdf"
+      }
+    ]
+  },
+  "review": { "status": "draft" }
+}

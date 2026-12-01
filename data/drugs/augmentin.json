@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "augmentin",
+  "content": {
+    "displayName": "Augmentin",
+    "aliases": ["Augmentin 375", "Augmentin 625", "Augmentin 1g", "Co-amoxiclav"],
+    "genericName": "Amoxicillin + Clavulanic acid (co-amoxiclav)",
+    "drugClass": "Antibiotic (a penicillin combined with a beta-lactamase inhibitor)",
+    "usedFor": "Treating certain bacterial infections, such as some chest, ear, sinus, urine, skin and dental infections. It does not work against viral infections such as colds or flu.",
+    "activeIngredients": [
+      { "name": "Amoxicillin", "strength": "500 mg per 625 mg tablet" },
+      { "name": "Clavulanic acid", "strength": "125 mg per 625 mg tablet" }
+    ],
+    "formsAndStrengths": [
+      "375 mg tablets: amoxicillin 250 mg / clavulanic acid 125 mg",
+      "625 mg tablets: amoxicillin 500 mg / clavulanic acid 125 mg",
+      "1 g tablets: amoxicillin 875 mg / clavulanic acid 125 mg",
+      "Liquid (oral suspension) for children, in several strengths"
+    ],
+    "brandOwner": "GSK (GlaxoSmithKline)",
+    "manufacturerNote": "Augmentin is a GSK brand. Other companies make co-amoxiclav under different names.",
+    "adultDosing": {
+      "appliesTo": "Adults and children weighing 40 kg or more, using 625 mg tablets",
+      "doseInstructions": ["1 tablet three times a day."],
+      "maximum": null,
+      "howToTake": [
+        "Take it at the start of a meal.",
+        "Space the doses evenly through the day.",
+        "The 375 mg and 1 g tablets are taken on different schedules. Follow your prescription."
+      ],
+      "duration": "As prescribed. Treatment should not go beyond 14 days without a review by a doctor."
+    },
+    "childrenNote": "Children under 40 kg need a dose based on their weight, usually as a liquid. Only give it as prescribed by a doctor.",
+    "keyWarnings": [
+      "Do not take it if you have ever had an allergic reaction to penicillin. Tell the prescriber about any allergy to other antibiotics, such as cephalosporins.",
+      "Do not take it if you had jaundice or liver problems with this medicine before.",
+      "Only use antibiotics when prescribed. Using them when they are not needed helps bacteria become resistant.",
+      "Tell your doctor if you take blood thinners such as warfarin."
+    ],
+    "seekHelpIf": [
+      "Rash, swelling of the face, lips or tongue, or difficulty breathing. Get emergency help.",
+      "Severe or bloody diarrhoea.",
+      "Yellowing of the skin or the whites of the eyes."
+    ],
+    "packagingRedFlags": [
+      "Augmentin is a GSK brand. Check that the companies named on the pack match the registered product, using the NAFDAC number check.",
+      "Both strengths should be stated, for example amoxicillin 500 mg / clavulanic acid 125 mg. A missing clavulanic acid strength is a red flag.",
+      "The batch number and expiry date should be printed on the box and every blister strip, and they should match.",
+      "Tablets should be whole and evenly coloured, and the blister foil should be intact."
+    ],
+    "sources": [
+      {
+        "title": "Augmentin 625 mg Tablets: Summary of Product Characteristics (emc)",
+        "url": "https://www.medicines.org.uk/emc/product/281/smpc"
+      },
+      {
+        "title": "Augmentin 625 mg Tablets: Patient information leaflet (emc)",
+        "url": "https://www.medicines.org.uk/emc/files/pil.281.pdf"
+      }
+    ]
+  },
+  "review": { "status": "draft" }
+}

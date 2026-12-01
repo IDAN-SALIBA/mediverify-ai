@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "id": "coartem-genuine-01",
+      "label": "genuine",
+      "productName": "Coartem",
+      "source": "Bought from a licensed community pharmacy, receipt kept",
+      "photos": [
+        {
+          "file": "coartem-genuine-01-side.jpg",
+          "view": "box_side",
+          "expected": { "nafdacRegNo": "A4-0000", "batch": "AB1234", "expiry": "02/2028" }
+        },
+        { "file": "coartem-genuine-01-blister.jpg", "view": "blister_back", "expected": { "batch": "AB1234" } }
+      ]
+    },
+    {
+      "id": "test-fake-misspelt-01",
+      "label": "counterfeit",
+      "productName": "Paracetamol",
+      "source": "Genuine pack with the manufacturer name deliberately altered with a marker (staged test)",
+      "notes": "Tests whether a clear misspelling is caught as a decisive finding.",
+      "photos": [{ "file": "test-fake-misspelt-01-front.jpg", "view": "box_front" }]
+    }
+  ]
+}

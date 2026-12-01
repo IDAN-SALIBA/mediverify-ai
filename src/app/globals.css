@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. Colours meet WCAG AA contrast (at least 4.5:1) for text on their paired
+ * backgrounds. Status is never shown by colour alone: every badge also has an icon and text.
+ * System fonts only, so no web-font download on slow networks.
+ */
+@theme {
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --color-ink: #0f172a;
+  --color-ink-muted: #334155;
+  --color-canvas: #f4f6f8;
+  --color-surface: #ffffff;
+  --color-line: #cbd5e1;
+
+  --color-brand: #0b5cad;
+  --color-brand-strong: #084785;
+  --color-brand-soft: #e6f0fa;
+
+  --color-ok: #0f7a3d;
+  --color-ok-soft: #e7f6ed;
+  --color-warn: #8a5a00;
+  --color-warn-soft: #fff4d6;
+  --color-danger: #b42318;
+  --color-danger-soft: #fdecea;
+  --color-neutral: #475569;
+  --color-neutral-soft: #eef2f6;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

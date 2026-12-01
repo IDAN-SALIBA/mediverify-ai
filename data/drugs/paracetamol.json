@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "paracetamol",
+  "content": {
+    "displayName": "Paracetamol",
+    "aliases": ["Acetaminophen", "Paracetamol 500mg"],
+    "genericName": "Paracetamol (acetaminophen)",
+    "drugClass": "Pain reliever and fever reducer (analgesic and antipyretic)",
+    "usedFor": "Relieving mild to moderate pain, such as headache, toothache, period pain and body aches, and reducing fever.",
+    "activeIngredients": [{ "name": "Paracetamol", "strength": "500 mg per tablet (the most common strength)" }],
+    "formsAndStrengths": [
+      "500 mg tablets and caplets",
+      "1 g tablets",
+      "Syrups and suspensions for children, for example 120 mg/5 ml and 250 mg/5 ml",
+      "Suppositories"
+    ],
+    "brandOwner": null,
+    "manufacturerNote": "Many companies make paracetamol. The pack must clearly name the manufacturer and its address.",
+    "adultDosing": {
+      "appliesTo": "Adults, using 500 mg tablets",
+      "doseInstructions": ["1 or 2 tablets every 4 to 6 hours when needed."],
+      "maximum": "No more than 8 tablets (4 g) in 24 hours.",
+      "howToTake": [
+        "Leave at least 4 hours between doses.",
+        "It can be taken with or without food.",
+        "If you weigh less than 50 kg, ask a pharmacist for the right dose."
+      ],
+      "duration": "Do not take it for more than 3 days without speaking to a doctor or pharmacist."
+    },
+    "childrenNote": "Children's doses depend on age and weight and are usually given as syrup. Use the measuring device and dosing chart that come with the children's product.",
+    "keyWarnings": [
+      "Do not take it with any other medicine that contains paracetamol, including many cold and flu remedies.",
+      "Taking more than the maximum can cause serious liver damage, which may not show for 1 to 2 days.",
+      "If you drink alcohol heavily, or have liver or kidney disease, ask a pharmacist before taking it."
+    ],
+    "seekHelpIf": [
+      "Anyone has taken more than the maximum dose. Get medical help immediately, even if they feel well.",
+      "Pain or fever lasts more than 3 days."
+    ],
+    "packagingRedFlags": [
+      "The manufacturer's name and address should be clearly printed on the pack.",
+      "The strength (for example 500 mg) should be stated on both the pack and the blister strip.",
+      "The batch number and expiry date should be printed on the box and each strip, and they should match.",
+      "Tablets should be the same size and colour, and should not crumble."
+    ],
+    "sources": [
+      { "title": "Paracetamol for adults (NHS)", "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/" },
+      {
+        "title": "Paracetamol 500 mg Tablets: Summary of Product Characteristics (emc)",
+        "url": "https://www.medicines.org.uk/emc/product/100828/smpc"
+      }
+    ]
+  },
+  "review": { "status": "draft" }
+}
